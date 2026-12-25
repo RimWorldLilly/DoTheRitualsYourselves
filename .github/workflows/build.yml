@@ -1,0 +1,107 @@
+name: Build and commit mod DLL
+
+on:
+  push:
+    branches:
+      - "**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mod-build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out mod repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Check out RimWorldModBase reference DLLs
+        uses: actions/checkout@v6
+        with:
+          repository: RimWorldLilly/RimWorldModBase
+          ref: master
+          path: .build/RimWorldModBase
+          sparse-checkout: dll
+          persist-credentials: false
+
+      - name: Set up .NET SDK 10
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Build mod
+        shell: pwsh
+        run: |
+          $referenceRoot = Join-Path $env:GITHUB_WORKSPACE ".build/RimWorldModBase/dll"
+          dotnet build "Source/DoTheRitualsYourselves/DoTheRitualsYourselves/DoTheRitualsYourselves.csproj" --configuration Release --nologo "-p:GameRoot=$referenceRoot" "-p:HarmonyPath=$(Join-Path $referenceRoot '0Harmony.dll')"
+          if ($LASTEXITCODE -ne 0) {
+            exit $LASTEXITCODE
+          }
+
+          $dllPath = Join-Path $env:GITHUB_WORKSPACE "Assemblies/DoTheRitualsYourselves.dll"
+          if (-not (Test-Path $dllPath)) {
+            throw "Build succeeded but Assemblies/DoTheRitualsYourselves.dll was not created."
+          }
+
+      - name: Commit updated mod DLL and release metadata
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- "Assemblies/DoTheRitualsYourselves.dll"
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) {
+            Write-Host "The built DLL has no changes; no commit is needed."
+            exit 0
+          }
+
+          $historyCount = [int](git rev-list --count HEAD)
+          if ($LASTEXITCODE -ne 0) {
+            throw "Could not determine the complete commit count."
+          }
+          $nextPatch = $historyCount + 1
+
+          $aboutPath = "About/About.xml"
+          $aboutText = Get-Content $aboutPath -Raw
+          $versionMatch = [regex]::Match($aboutText, '<modVersion\b[^>]*>(\d+)\.(\d+)\.\d+</modVersion>')
+          if (-not $versionMatch.Success) {
+            throw "Could not locate the three-part modVersion in About/About.xml."
+          }
+          $nextVersion = "$($versionMatch.Groups[1].Value).$($versionMatch.Groups[2].Value).$nextPatch"
+          $aboutText = [regex]::Replace(
+            $aboutText,
+            '(<modVersion\b[^>]*>)(\d+\.\d+\.\d+)(</modVersion>)',
+            ('${1}' + $nextVersion + '${3}'),
+            [System.Text.RegularExpressions.RegexOptions]::None
+          )
+          Set-Content -Path $aboutPath -Value $aboutText -NoNewline -Encoding utf8
+
+          $changelogPath = "CHANGELOG.txt"
+          $changelog = Get-Content $changelogPath -Raw
+          $newline = [Environment]::NewLine
+          $changelog = ("v{0}{1}- [빌드] GitHub Actions에서 RimWorld 1.7용 DLL 갱신.{1}{1}" -f $nextVersion, $newline) + $changelog
+          Set-Content -Path $changelogPath -Value $changelog -NoNewline -Encoding utf8
+
+          git add -- "About/About.xml" "CHANGELOG.txt"
+          git diff --cached --check
+          if ($LASTEXITCODE -ne 0) {
+            throw "Whitespace validation failed."
+          }
+
+          git commit -m "Build: update 1.7 mod DLL v$nextVersion [skip ci]"
+          if ($LASTEXITCODE -ne 0) {
+            exit $LASTEXITCODE
+          }
+          git push origin "HEAD:$env:GITHUB_REF_NAME"
+          if ($LASTEXITCODE -ne 0) {
+            exit $LASTEXITCODE
+          }

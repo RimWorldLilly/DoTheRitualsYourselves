@@ -1,0 +1,6 @@
+v1.0.13
+- [수정] thingClass가 없는 ThingDef에서 발생하던 행사 그룹 초기화 NullReferenceException 수정.
+- [수정] 개별 RitualGroupLister 생성 실패가 전체 행사 목록 초기화를 중단하지 않도록 격리.
+- [빌드] RimWorld 1.7 및 .NET SDK 10 기준 프로젝트와 Build.bat 구성.
+- [정리] RimWorld 1.5/1.6 버전 폴더와 지원 표기를 제거하고 1.7 전용 루트 구조로 통합.
+- [문서] 한국어/영어 README와 프로젝트별 AI 작업 가이드 추가.

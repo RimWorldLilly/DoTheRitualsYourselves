@@ -4,11 +4,16 @@
     <author>Woolyung</author>
     <packageId>Woolyung.DoTheRitualsYourselves</packageId>
     <supportedVersions>
-        <li>1.5</li>
-        <li>1.6</li>
         <li>1.7</li>
     </supportedVersions>
-    <description>
-Colonists prepare and start rituals on their own. Naturally.
-    </description>
+    <description>[한국어]
+정착민들이 설정된 정책과 조건에 따라 의식을 준비하고 자동으로 시작합니다. Ideology 및 Royalty의 의식 기반 행사를 지원합니다.
+
+[English]
+Allows colonists to prepare and automatically start rituals according to configured policies and conditions. Supports ritual-based events from Ideology and Royalty.
+
+[설명서]
+한국어: https://github.com/RimWorldLilly/DoTheRitualsYourselves/blob/main/README.ko.md
+English: https://github.com/RimWorldLilly/DoTheRitualsYourselves/blob/main/README.en.md</description>
+    <modVersion IgnoreIfNoMatchingField="True">1.0.13</modVersion>
 </ModMetaData>
