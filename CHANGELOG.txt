@@ -1,3 +1,7 @@
+v1.0.16
+- [About] 의식 자동 관리의 주요 목적과 지원 범위를 한국어·영어로 보강.
+- [저작권/라이선스] About에 원작자 Woolyung Lee, 원본 MIT License, 원저작권 및 Lilly 수정·유지보수 저작권을 두 언어로 명시하고 LICENSE 전문 링크 추가.
+
 v1.0.15
 - [메타데이터] PackageId를 Lilly.DoTheRitualsYourselves로 변경하고 About을 Lilly 모드 규격으로 정리.
 - [크레딧] 원작자 Woolyung 표기와 원본 MIT 저작권 고지를 유지하고 Lilly 유지보수 표기 추가.

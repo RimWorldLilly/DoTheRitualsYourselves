@@ -20,13 +20,27 @@
     <li>brrainz.harmony</li>
   </loadAfter>
   <description>[한국어]
-정착민들이 플레이어가 정한 조건에 따라 의식을 준비하고 자동으로 시작합니다. 반복적인 의식 관리를 줄이고 정착지 행사를 일관되게 운영할 수 있습니다.
+정착민들이 플레이어가 설정한 정책에 맞춰 의식을 준비하고 자동으로 시작하도록 합니다. 의식별 자동 시작과 즉시 시작을 지원하며, 참가 조건과 의식 일정에 맞춰 반복적인 의식 관리를 줄일 수 있습니다. 의식 장소와 역할별 우선 참가자를 지정할 수 있고, 사용자 지정 정책으로 정착지 운영 방식에 맞는 의식 관리를 구성할 수 있습니다. 정착지 의식과 이념 의식을 그룹별로 관리하며, Ideology 및 Royalty DLC의 관련 의식도 해당 DLC가 활성화된 경우 지원합니다.
 
 [English]
-Colonists prepare and start rituals automatically when player-defined conditions are met, reducing repetitive ritual management and keeping colony events on schedule.
+Colonists can prepare and start rituals automatically according to player-configured policies. The mod reduces repetitive ritual management with per-ritual automatic or manual starts, configurable policies, preferred ritual locations, and role preferences. Colony and ideology rituals are organized into groups, with additional ritual-system events available when the Ideology or Royalty DLC is enabled.
 
-[설명서]
+[저작권 및 라이선스]
+원작자: Woolyung Lee
+원작 라이선스: MIT License
+원작 저작권: Copyright (c) 2026 Woolyung Lee
+수정 및 유지보수: Copyright (c) 2026 Lilly
+라이선스 전문: https://github.com/RimWorldLilly/DoTheRitualsYourselves/blob/main/LICENSE
+
+[Copyright &amp; License]
+Original author: Woolyung Lee
+Original license: MIT License
+Original copyright: Copyright (c) 2026 Woolyung Lee
+Modifications and maintenance: Copyright (c) 2026 Lilly
+Full license text: https://github.com/RimWorldLilly/DoTheRitualsYourselves/blob/main/LICENSE
+
+[설명서 / Documentation]
 한국어: https://github.com/RimWorldLilly/DoTheRitualsYourselves/blob/main/README.ko.md
 English: https://github.com/RimWorldLilly/DoTheRitualsYourselves/blob/main/README.en.md</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.15</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.16</modVersion>
 </ModMetaData>
