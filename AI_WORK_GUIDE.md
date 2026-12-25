@@ -42,6 +42,8 @@
 
 ## 기능 구현 위치
 
+- Core/DoTheRitualsYourselvesMod.cs: Verse.Mod 진입점, Mod Settings 초기화 및 모드 옵션 UI.
+- Core/DoTheRitualsYourselvesSettings.cs: 자동 시작 기본값 옵션의 ModSettings 저장.
 - Core/RitualStarter.cs: 의식 시작 가능 여부, 참가자 배정 및 예상 품질 계산.
 - Lister/RitualLister.cs: RitualGroupLister 하위 클래스를 Reflection으로 검색하고 그룹을 등록한다.
 - Lister/GroupLister/ColonyRitualGroupLister.cs: 정착지 의식 그룹에 속하는 건물 Def 검색.
@@ -50,7 +52,7 @@
 - Lister/Rituals/Ritual.cs: 의식 메타데이터, 정책 및 시작 처리의 공통 래퍼.
 - Lister/Rituals/AbilityRitual.cs, ManualIdRitual.cs: 기본 의식으로 직접 표현되지 않는 의식 유형의 래퍼.
 - RitualPolicies/: 상시 및 편집 가능한 행사 정책과 참여 조건 검사.
-- ExtraData/RitualExtraData.cs: 행사별 자동 실행, 정책, 장소, 역할 설정 데이터.
+- ExtraData/RitualExtraData.cs: 행사별 자동 실행, 정책, 장소, 역할 설정 데이터. 새로 생성되거나 저장값이 없는 행사에는 모드 옵션의 자동 시작 기본값을 적용하며, 이미 저장된 행사별 값은 보존한다.
 - WorldComponents/WorldComponent_AutoRituals.cs: 월드 틱 중 자동 시작 검사 및 행사별 상태 저장.
 - WorldComponents/WorldComponent_RitualPolicy.cs: 사용자 정책 목록과 ID 저장.
 - Windows/MainTabWindow_AutoRituals.cs: 행사 그룹/목록, 즉시 시작, 자동 시작, 정책, 장소, 역할 UI.

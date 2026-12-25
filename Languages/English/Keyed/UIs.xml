@@ -70,4 +70,6 @@
     <DoTheRitualsYourselves.UI.AssignRole.Unassigned>Unassigned</DoTheRitualsYourselves.UI.AssignRole.Unassigned>
     <DoTheRitualsYourselves.UI.AssignRole.Unassigned.Tip>This is the list of participants without assigned role priorities. If preferred assignment fails, participants will be chosen from the unassigned list.</DoTheRitualsYourselves.UI.AssignRole.Unassigned.Tip>
     <DoTheRitualsYourselves.UI.AssignRole.None>No Role</DoTheRitualsYourselves.UI.AssignRole.None>
+    <DoTheRitualsYourselves.Settings.AutoStartByDefault.Label>Enable Auto Start by Default</DoTheRitualsYourselves.Settings.AutoStartByDefault.Label>
+    <DoTheRitualsYourselves.Settings.AutoStartByDefault.Tip>Newly discovered rituals start with Auto Start checked. Existing per-ritual settings already saved in the current world are preserved.</DoTheRitualsYourselves.Settings.AutoStartByDefault.Tip>
 </LanguageData>

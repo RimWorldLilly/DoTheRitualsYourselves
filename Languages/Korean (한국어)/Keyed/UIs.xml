@@ -70,4 +70,6 @@
     <DoTheRitualsYourselves.UI.AssignRole.Unassigned>미지정</DoTheRitualsYourselves.UI.AssignRole.Unassigned>
     <DoTheRitualsYourselves.UI.AssignRole.Unassigned.Tip>역할 우선순위를 배정하지 않은 목록입니다. 우선 배정에 실패하면 미지정에서 역할을 지정합니다.</DoTheRitualsYourselves.UI.AssignRole.Unassigned.Tip>
     <DoTheRitualsYourselves.UI.AssignRole.None>역할 없음</DoTheRitualsYourselves.UI.AssignRole.None>
+    <DoTheRitualsYourselves.Settings.AutoStartByDefault.Label>새 행사 자동 시작 기본값</DoTheRitualsYourselves.Settings.AutoStartByDefault.Label>
+    <DoTheRitualsYourselves.Settings.AutoStartByDefault.Tip>새롭게 등록되거나 저장된 자동 시작 설정이 없는 행사는 자동 시작이 기본으로 체크됩니다. 현재 세이브에 이미 저장된 행사별 설정은 유지됩니다.</DoTheRitualsYourselves.Settings.AutoStartByDefault.Tip>
 </LanguageData>
