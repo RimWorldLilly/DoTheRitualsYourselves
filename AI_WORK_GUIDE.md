@@ -6,7 +6,7 @@
 
 - 저장소: https://github.com/RimWorldLilly/DoTheRitualsYourselves
 - 모드 이름: Do The Rituals Yourselves
-- PackageId: **Woolyung.DoTheRitualsYourselves**
+- PackageId: **Lilly.DoTheRitualsYourselves**
 - 지원 게임 버전: RimWorld 1.7만 지원
 - 빌드 도구: .NET SDK 10
 - 대상 프레임워크: **net10.0**
@@ -14,7 +14,17 @@
 - 빌드 진입점: 저장소 루트 **Build.bat**
 - 산출물: **Assemblies/DoTheRitualsYourselves.dll**
 - 언어: English, Korean
-- 라이선스: MIT. 원저작권 및 LICENSE 고지를 보존한다.
+- 원작자: Woolyung (WooLyung). 이 저장소는 Lilly가 유지·수정하는 RimWorld 1.7 포크다.
+- 원본 저장소: https://github.com/WooLyung/DoTheRitualsYourselves
+- 라이선스: MIT. Woolyung Lee의 원본 저작권 고지와 LICENSE 원문을 보존하고, Lilly의 수정·유지보수 고지를 함께 둔다.
+
+## 모드 식별자 및 원작 크레딧
+
+- About의 PackageId는 `Lilly.DoTheRitualsYourselves`다. 원본 `Woolyung.DoTheRitualsYourselves`와 별개의 모드 식별자다.
+- PackageId 변경은 기존 세이브의 저장된 모드 목록에서 원본 ID를 새 ID와 동일하게 취급하지 않으므로, 기존 저장 게임의 모드 목록 경고/누락 표시가 발생할 수 있다.
+- `About/PublishedFileId.txt`는 원래 Workshop 항목 `3511385838`을 유지한다.
+- About author는 Lilly와 원작자 Woolyung을 함께 표시한다. 원본 MIT 라이선스와 원저작권 고지를 삭제하거나 교체하지 않는다.
+- 모드 아이콘 리소스는 `Textures/Lilly_64.png`, About의 `modIconPath` 값은 확장자와 경로를 제외한 `Lilly_64`다.
 
 ## 주요 폴더 구조
 

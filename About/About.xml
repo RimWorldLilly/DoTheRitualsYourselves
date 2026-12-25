@@ -1,19 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-    <name>Do The Rituals Yourselves</name>
-    <author>Woolyung</author>
-    <packageId>Woolyung.DoTheRitualsYourselves</packageId>
-    <supportedVersions>
-        <li>1.7</li>
-    </supportedVersions>
-    <description>[한국어]
-정착민들이 설정된 정책과 조건에 따라 의식을 준비하고 자동으로 시작합니다. Ideology 및 Royalty의 의식 기반 행사를 지원합니다.
+  <name>Do The Rituals Yourselves</name>
+  <packageId>Lilly.DoTheRitualsYourselves</packageId>
+  <author>Lilly, Woolyung</author>
+  <url>https://github.com/RimWorldLilly/DoTheRitualsYourselves</url>
+  <modIconPath>Lilly_64</modIconPath>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <description>[한국어]
+정착민들이 플레이어가 정한 조건에 따라 의식을 준비하고 자동으로 시작합니다. 반복적인 의식 관리를 줄이고 정착지 행사를 일관되게 운영할 수 있습니다.
 
 [English]
-Allows colonists to prepare and automatically start rituals according to configured policies and conditions. Supports ritual-based events from Ideology and Royalty.
+Colonists prepare and start rituals automatically when player-defined conditions are met, reducing repetitive ritual management and keeping colony events on schedule.
 
 [설명서]
 한국어: https://github.com/RimWorldLilly/DoTheRitualsYourselves/blob/main/README.ko.md
 English: https://github.com/RimWorldLilly/DoTheRitualsYourselves/blob/main/README.en.md</description>
-    <modVersion IgnoreIfNoMatchingField="True">1.0.14</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.15</modVersion>
 </ModMetaData>

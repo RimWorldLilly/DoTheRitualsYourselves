@@ -4,6 +4,6 @@
 
 # Do The Rituals Yourselves
 
-RimWorld 1.7 mod that lets colonists prepare and automatically start rituals according to configurable policies.
+Lilly-maintained RimWorld 1.7 fork of WooLyung's original mod. Colonists prepare and automatically start rituals according to configurable policies.
 
 Choose a language above for feature details, configuration instructions, and the extension API.

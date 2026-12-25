@@ -6,7 +6,7 @@
 
 ## 개요
 
-Do The Rituals Yourselves는 플레이어가 수동으로 시작해야 하는 RimWorld 의식 시스템 기반 행사를 설정된 정책에 따라 정착민들이 자동으로 준비하고 시작하도록 합니다.
+Do The Rituals Yourselves는 WooLyung이 제작한 원본 모드를 바탕으로 Lilly가 RimWorld 1.7용으로 유지·수정하는 포크입니다. 플레이어가 설정한 정책에 따라 정착민들이 의식 시스템 기반 행사를 자동으로 준비하고 시작하도록 합니다.
 
 기본 그룹은 정착지 행사와 이념 행사로 구성됩니다. Ideology 및 Royalty DLC가 설치되어 있으면 해당 DLC에서 제공하는 의식 시스템 기반 행사도 사용할 수 있습니다.
 
@@ -94,6 +94,14 @@ RitualGroup은 화면에서 함께 표시되는 행사 그룹을 나타냅니다
 - ValidateSpot은 선택한 대상에서 행사를 진행할 수 있는지 검사합니다. 별도 장소 규칙이 필요하면 재정의합니다.
 
 확장 클래스의 생성자는 선택적이거나 일부 데이터가 없는 Def를 고려해야 합니다. 일부 ThingDef에는 thingClass가 없을 수 있으므로 해당 멤버에 접근하기 전에 null 검사를 해야 합니다. 제3자 lister의 생성이 실패하면 오류를 기록하고 해당 lister만 건너뛰어 다른 그룹의 로딩을 유지합니다.
+
+## 원본 프로젝트 및 유지보수
+
+이 저장소는 WooLyung의 원본 Do The Rituals Yourselves를 바탕으로 Lilly가 RimWorld 1.7용으로 유지·수정합니다. 원작자의 MIT 라이선스와 저작권 고지는 [LICENSE](LICENSE)에 보존되어 있습니다.
+
+- 원작자: **Woolyung (WooLyung)**
+- 원본 소스: [WooLyung/DoTheRitualsYourselves](https://github.com/WooLyung/DoTheRitualsYourselves)
+- 유지보수 소스: [RimWorldLilly/DoTheRitualsYourselves](https://github.com/RimWorldLilly/DoTheRitualsYourselves)
 
 ## 라이선스 및 링크
 

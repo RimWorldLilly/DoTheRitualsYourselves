@@ -1,3 +1,8 @@
+v1.0.15
+- [메타데이터] PackageId를 Lilly.DoTheRitualsYourselves로 변경하고 About을 Lilly 모드 규격으로 정리.
+- [크레딧] 원작자 Woolyung 표기와 원본 MIT 저작권 고지를 유지하고 Lilly 유지보수 표기 추가.
+- [아이콘] Textures/Lilly_64.png 및 About modIconPath 리소스 키 추가.
+- [문서] PackageId 변경, 원작 출처 및 유지보수 관계를 README와 AI 작업 가이드에 반영.
 v1.0.14
 - [빌드] GitHub Actions에서 RimWorld 1.7용 DLL 갱신.
 

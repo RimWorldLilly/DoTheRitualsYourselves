@@ -6,7 +6,7 @@
 
 ## Overview
 
-Do The Rituals Yourselves allows colonists to prepare and start Ritual-system events automatically according to rules configured by the player. It extends the normal ritual flow so that events that would usually be started manually can be scheduled and started when their requirements are met.
+Do The Rituals Yourselves is a Lilly-maintained RimWorld 1.7 fork of WooLyung's original mod. It allows colonists to prepare and start Ritual-system events automatically according to rules configured by the player. It extends the normal ritual flow so that events that would usually be started manually can be scheduled and started when their requirements are met.
 
 The built-in groups cover colony rituals and ideology rituals. Ritual-based events provided by Ideology and Royalty are available when the corresponding DLC is installed.
 
@@ -94,6 +94,14 @@ A RitualGroup represents the rituals displayed together in one group:
 - ValidateSpot determines whether a selected target can host a ritual. Override it for special target rules.
 
 Extension constructors should tolerate optional or incomplete Def data. A missing ThingDef.thingClass is valid for some Defs and must be checked before accessing members on it. A failing third-party lister is logged and skipped so it does not prevent other listers from loading.
+
+## Original project and maintenance
+
+This repository is maintained by Lilly and adapts WooLyung's original Do The Rituals Yourselves mod for RimWorld 1.7. The original author's MIT license and copyright notice are preserved in [LICENSE](LICENSE).
+
+- Original author: **Woolyung (WooLyung)**
+- Original source: [WooLyung/DoTheRitualsYourselves](https://github.com/WooLyung/DoTheRitualsYourselves)
+- Maintained source: [RimWorldLilly/DoTheRitualsYourselves](https://github.com/RimWorldLilly/DoTheRitualsYourselves)
 
 ## License and links
 
